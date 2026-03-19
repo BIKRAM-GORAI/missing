@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Report Sighting</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white p-6 rounded-xl shadow-md w-full max-w-md">
+
+    <h2 class="text-2xl font-bold mb-4 text-center text-blue-600">
+      Report Sighting
+    </h2>
+
+    <form id="reportForm" class="flex flex-col gap-3">
+
+      <input type="text" id="location" placeholder="Location" required
+        class="border p-2 rounded" />
+
+      <input type="file" id="image" required
+        class="border p-2 rounded" />
+
+      <button type="submit"
+        class="bg-blue-500 text-white py-2 rounded hover:bg-blue-600">
+        Submit Report
+      </button>
+
+    </form>
+
+  </div>
+
+  <script src="report.js"></script>
+
+</body>
+</html>
