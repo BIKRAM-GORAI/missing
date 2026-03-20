@@ -26,10 +26,14 @@ def compare_images(img1_url, img2_url):
             model_name="ArcFace"
         )
 
+        confidence = float(1 - result["distance"])
+        # custom threshold
+        THRESHOLD = 0.6
         return {
-            "match": result["verified"],
-            "confidence": float(1 - result["distance"])
+            "match": confidence >= THRESHOLD,
+            "confidence": confidence
         }
+    
 
     except Exception as e:
         return {
